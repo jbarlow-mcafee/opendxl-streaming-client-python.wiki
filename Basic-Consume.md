@@ -1,6 +1,6 @@
 This sample demonstrates how to establish a channel connection to the DXL
-streaming consumer service. Once the connection is established, the sample
-repeatedly consumes and displays available records for the consumer group.
+streaming service. Once the connection is established, the sample repeatedly
+consumes and displays available records for the consumer group.
 
 The majority of the sample code is shown below:
 
@@ -33,8 +33,8 @@ with Channel(CHANNEL_URL,
                 topics=CHANNEL_TOPIC_SUBSCRIPTIONS)
 ```
 
-The first step is to create a channel to the consumer service. The channel
-includes the URL to the consumer service, `CHANNEL_URL`, and credentials
+The first step is to create a channel to the streaming service. The channel
+includes the URL to the streaming service, `CHANNEL_URL`, and credentials
 that the client uses to authenticate itself to the service, `CHANNEL_USERNAME`
 and `CHANNEL_PASSWORD`.
 
@@ -49,8 +49,8 @@ for new records and would instead return.
 The final step is to call the `run()` method. The `run()` method establishes a
 consumer instance with the service, subscribes the consumer instance for events
 delivered to the `topics` included in the `CHANNEL_TOPIC_SUBSCRIPTIONS`
-variable, and continuously polls the consumer service for available records. The
-payloads from any records which are received from the consumer service are
+variable, and continuously polls the streaming service for available records. The
+payloads from any records which are received from the streaming service are
 passed in a call to the `process_callback` function. Note that if no records
 are received from a poll attempt, an empty list of payloads is passed into the
 `process_callback` function.
