@@ -10,9 +10,9 @@
 
 **SDK Modules**
 
-  * [Channel](https://opendxl.github.io/opendxl-streaming-client-python/pydoc/dxlstreamingconsumerclient.channel.html)
-  * [Auth](https://opendxl.github.io/opendxl-streaming-client-python/pydoc/dxlstreamingconsumerclient.auth.html)
-  * [Error](https://opendxl.github.io/opendxl-streaming-client-python/pydoc/dxlstreamingconsumerclient.error.html)
+  * [Channel](https://opendxl.github.io/opendxl-streaming-client-python/pydoc/dxlstreamingclient.channel.html)
+  * [Auth](https://opendxl.github.io/opendxl-streaming-client-python/pydoc/dxlstreamingclient.auth.html)
+  * [Error](https://opendxl.github.io/opendxl-streaming-client-python/pydoc/dxlstreamingclient.error.html)
   
 **Examples**
 
