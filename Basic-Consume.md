@@ -33,10 +33,10 @@ with Channel(CHANNEL_URL,
                 topics=CHANNEL_TOPIC_SUBSCRIPTIONS)
 ```
 
-The first step is to create a channel to the streaming service. The channel
-includes the URL to the streaming service, `CHANNEL_URL`, and credentials
-that the client uses to authenticate itself to the service, `CHANNEL_USERNAME`
-and `CHANNEL_PASSWORD`.
+The first step is to create a `Channel` instance, which establishes a channel
+to the streaming service. The channel includes the URL to the streaming
+service, `CHANNEL_URL`, and credentials that the client uses to authenticate
+itself to the service, `CHANNEL_USERNAME` and `CHANNEL_PASSWORD`.
 
 The example defines a `process_callback` function which is invoked with the
 payloads (a list of dictionary objects) extracted from records consumed from the
